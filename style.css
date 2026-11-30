@@ -268,6 +268,100 @@ h1 span {
   background: #141813;
 }
 
+.more-projects {
+  padding-top: 78px;
+  padding-bottom: 88px;
+}
+
+.academic {
+  padding-top: 82px;
+  padding-bottom: 90px;
+  background: #141813;
+}
+
+.academic-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 14px;
+}
+
+.academic-card {
+  display: flex;
+  min-width: 0;
+  flex-direction: column;
+  align-items: flex-start;
+  padding: 21px;
+  border: 1px solid var(--line);
+  border-radius: 5px;
+  background: var(--surface);
+}
+
+.academic-card .project-kicker {
+  margin-bottom: 9px;
+}
+
+.academic-card h3 {
+  margin-bottom: 10px;
+  font-size: 19px;
+  font-weight: 600;
+  letter-spacing: -0.05em;
+}
+
+.academic-card > p:not(.project-kicker) {
+  flex: 1;
+  margin-bottom: 16px;
+  color: var(--muted);
+  font-size: 11px;
+  line-height: 1.8;
+}
+
+.academic-card .tech-list {
+  margin-bottom: 19px;
+}
+
+.academic-card .project-link {
+  margin-top: auto;
+}
+
+.profile-repository {
+  padding-top: 0;
+  padding-bottom: 83px;
+}
+
+.profile-repository-card {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 30px;
+  padding: 24px 27px;
+  border: 1px solid var(--line);
+  border-radius: 5px;
+  background: var(--surface);
+}
+
+.profile-repository-card .project-kicker {
+  margin-bottom: 8px;
+}
+
+.profile-repository-card h2 {
+  margin-bottom: 7px;
+  font-size: 19px;
+  font-weight: 600;
+  letter-spacing: -0.05em;
+}
+
+.profile-repository-card p:not(.project-kicker) {
+  max-width: 600px;
+  margin: 0;
+  color: var(--muted);
+  font-size: 11px;
+  line-height: 1.8;
+}
+
+.profile-repository-card .project-link {
+  flex-shrink: 0;
+}
+
 .section-heading {
   display: flex;
   align-items: end;
@@ -648,6 +742,10 @@ h1 span {
     gap: 13px;
   }
 
+  .academic-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
   .project-visual {
     height: 175px;
   }
@@ -665,7 +763,11 @@ h1 span {
   }
 
   .site-header nav {
-    gap: 22px;
+    gap: 14px;
+  }
+
+  .site-header nav a {
+    font-size: 10px;
   }
 
   .hero {
@@ -712,6 +814,30 @@ h1 span {
   .project-grid {
     grid-template-columns: 1fr;
     gap: 17px;
+  }
+
+  .academic-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .more-projects,
+  .academic {
+    padding-top: 68px;
+    padding-bottom: 75px;
+  }
+
+  .profile-repository {
+    padding-top: 0;
+    padding-bottom: 70px;
+  }
+
+  .profile-repository-card {
+    display: block;
+    padding: 21px;
+  }
+
+  .profile-repository-card .project-link {
+    margin-top: 18px;
   }
 
   .project-visual {
