@@ -401,6 +401,10 @@ h1 span {
   gap: 20px;
 }
 
+.projects .project-grid {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
 .project-card {
   overflow: hidden;
   border: 1px solid var(--line);
@@ -500,6 +504,65 @@ h1 span {
   background:
     radial-gradient(ellipse at 50% 75%, rgb(194 249 112 / 9%), transparent 52%),
     linear-gradient(145deg, #1d2722, #171b18);
+}
+
+.academic-visual {
+  background:
+    radial-gradient(ellipse at 50% 75%, rgb(194 249 112 / 9%), transparent 52%),
+    linear-gradient(145deg, #202a31, #171b18);
+}
+
+.academic-window {
+  display: grid;
+  width: min(72%, 310px);
+  height: 153px;
+  grid-template-columns: 39px 1fr;
+  border: 5px solid #343a34;
+  border-radius: 5px;
+  background: #222c26;
+  box-shadow: 0 14px 28px rgb(0 0 0 / 32%);
+}
+
+.academic-window-nav {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding: 18px 10px;
+  border-right: 1px solid #3b443b;
+  background: #1b231f;
+}
+
+.academic-window-nav span {
+  width: 17px;
+  height: 3px;
+  border-radius: 2px;
+  background: #687365;
+}
+
+.academic-window-nav span:first-child {
+  background: var(--accent);
+}
+
+.academic-window-content {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding-left: 17px;
+}
+
+.academic-window-label {
+  margin-bottom: 9px;
+  color: #abb19f;
+  font-family: var(--mono);
+  font-size: 7px;
+  letter-spacing: 0.08em;
+}
+
+.academic-window-title {
+  font-size: 17px;
+  font-weight: 700;
+  letter-spacing: -0.05em;
+  line-height: 1.2;
 }
 
 .tv-screen {
@@ -740,6 +803,10 @@ h1 span {
 
   .project-grid {
     gap: 13px;
+  }
+
+  .projects .project-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 
   .academic-grid {
