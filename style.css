@@ -567,27 +567,6 @@ a:hover .arrow-icon {
   letter-spacing: -0.1em;
 }
 
-.screen-indicator {
-  position: absolute;
-  right: 13px;
-  bottom: -27px;
-  display: inline-flex;
-  align-items: center;
-  gap: 6px;
-  color: #c4c6bc;
-  font-family: var(--mono);
-  font-size: 7px;
-  letter-spacing: 0.08em;
-}
-
-.screen-indicator span {
-  width: 5px;
-  height: 5px;
-  border-radius: 50%;
-  background: var(--project-accent);
-  box-shadow: 0 0 8px rgb(var(--project-rgb) / 75%);
-}
-
 .art-decoration {
   position: absolute;
   top: 25%;

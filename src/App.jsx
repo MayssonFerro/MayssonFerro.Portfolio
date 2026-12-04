@@ -176,12 +176,6 @@ function ProjectArtwork({ project }) {
           loading="lazy"
           className="project-image"
         />
-        {project.theme === "projeto-tvs" && (
-          <span className="screen-indicator" aria-hidden="true">
-            <span />
-            AO VIVO NO CAMPUS
-          </span>
-        )}
       </div>
     );
   }
