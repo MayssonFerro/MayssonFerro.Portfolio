@@ -1,6 +1,6 @@
 # Portfólio — Maysson Ferro
 
-Portfólio pessoal desenvolvido em React com Vite e publicado no GitHub Pages.
+Portfólio pessoal desenvolvido em React com Vite e publicado na Vercel.
 
 ## Desenvolvimento local
 
@@ -18,5 +18,5 @@ npm run build
 npm run preview
 ```
 
-O workflow do GitHub Pages instala as dependências e publica o conteúdo de
-`dist` a cada atualização na branch `main`.
+A implantação do site é feita pela Vercel. O comando `npm run build` gera a
+versão de produção na pasta `dist`.
