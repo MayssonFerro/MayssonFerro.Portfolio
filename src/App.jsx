@@ -1,3 +1,5 @@
+import React from "react";
+
 const featuredProjects = [
   {
     number: "01",
