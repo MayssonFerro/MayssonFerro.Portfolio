@@ -526,10 +526,10 @@ a:hover .arrow-icon {
   width: 100%;
   height: 100%;
   border-radius: 2px;
-  object-fit: cover;
+  object-fit: contain;
 }
 
-.academic-artwork {
+.project-artwork--academic-side-quest {
   width: 80%;
   height: auto;
   aspect-ratio: 1.66;
@@ -544,62 +544,14 @@ a:hover .arrow-icon {
   transition: transform 350ms ease;
 }
 
-.project-card--academic-side-quest:hover .academic-artwork {
+.project-card--academic-side-quest:hover .project-artwork--academic-side-quest {
   transform: perspective(750px) rotateY(-2deg) rotateX(1deg) translateY(-3px);
 }
 
-.academic-window {
-  display: grid;
+.project-artwork--academic-side-quest .project-image {
   width: 100%;
   height: 100%;
-  grid-template-columns: 39px 1fr;
-  border-radius: 2px;
-  background:
-    radial-gradient(ellipse at 70% 20%, rgb(157 201 255 / 15%), transparent 50%),
-    #222c26;
-}
-
-.academic-window-nav {
-  display: flex;
-  flex-direction: column;
-  gap: 12px;
-  padding: 18px 10px;
-  border-right: 1px solid #3b443b;
-  background: #1b231f;
-}
-
-.academic-window-nav span {
-  width: 17px;
-  height: 3px;
-  border-radius: 2px;
-  background: #687365;
-}
-
-.academic-window-nav span:first-child {
-  background: var(--project-accent);
-}
-
-.academic-window-content {
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
-  padding-left: 17px;
-}
-
-.academic-window-label {
-  margin-bottom: 9px;
-  color: #abb19f;
-  font-family: var(--mono);
-  font-size: 7px;
-  letter-spacing: 0.08em;
-}
-
-.academic-window-title {
-  font-family: var(--display);
-  font-size: 17px;
-  font-weight: 700;
-  letter-spacing: -0.05em;
-  line-height: 1.2;
+  object-fit: contain;
 }
 
 .project-monogram {

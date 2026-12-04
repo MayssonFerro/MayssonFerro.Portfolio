@@ -1,4 +1,7 @@
 import React from "react";
+import academicSideQuestImage from "../assets/academic-side-quest-logo-sigla.png";
+import checkpointLogo from "../assets/checkpoint-logo.png";
+import projetoTVsImage from "../assets/projeto-tvs-partiuif.png";
 
 const featuredProjects = [
   {
@@ -8,7 +11,7 @@ const featuredProjects = [
     type: "Aplicativo mobile",
     description:
       "Um ponto de encontro para quem leva jogos a sério — e se diverte falando sobre eles. Registre suas experiências, descubra novos títulos e compartilhe reviews com a comunidade.",
-    image: "/assets/checkpoint-logo.png",
+    image: checkpointLogo,
     imageAlt: "Bandeira pixel art laranja do aplicativo CheckPoint",
     visualLabel: "Seu próximo jogo começa aqui",
     features: ["Reviews da comunidade", "Busca de jogos", "Perfis de jogador"],
@@ -23,9 +26,9 @@ const featuredProjects = [
     type: "Sistema web · IFMS",
     description:
       "Uma central para levar informação a cada tela do campus. Gerencie avisos, eventos e conteúdos programados em um só lugar, com atualizações pensadas para a rotina do IFMS.",
-    image: "/assets/projeto-tvs-campus.jpeg",
+    image: projetoTVsImage,
     imageAlt:
-      "Peça de divulgação de formatura exibida como exemplo de publicação do sistema",
+      "Arte do curso preparatório #PartiuIF para ingresso no IFMS, com uma estudante e o logotipo do projeto",
     visualLabel: "Informação em todos os espaços",
     features: ["Conteúdo agendado", "Gestão de telas", "Avisos e eventos"],
     technologies: ["Flask", "Python", "JavaScript", "SQLite"],
@@ -39,6 +42,9 @@ const featuredProjects = [
     type: "Projeto colaborativo · IFMS",
     description:
       "Sistema web para submissão e validação de horas complementares, desenvolvido na disciplina Atividades de Extensão IV do curso de TADS no IFMS. Minha contribuição foi no front-end.",
+    image: academicSideQuestImage,
+    imageAlt:
+      "Logotipo do Academic Side Quest, com um frasco pixel art e a sigla ASQ",
     visualLabel: "Missões acadêmicas",
     features: ["Projeto colaborativo", "Front-end", "IFMS · TADS"],
     technologies: ["Projeto colaborativo", "Front-end", "IFMS · TADS"],
@@ -176,29 +182,6 @@ function ProjectArtwork({ project }) {
             AO VIVO NO CAMPUS
           </span>
         )}
-      </div>
-    );
-  }
-
-  if (project.theme === "academic-side-quest") {
-    return (
-      <div className="project-artwork academic-artwork" aria-hidden="true">
-        <div className="academic-window">
-          <div className="academic-window-nav">
-            <span />
-            <span />
-            <span />
-          </div>
-          <div className="academic-window-content">
-            <span className="academic-window-label">HORAS COMPLEMENTARES</span>
-            <span className="academic-window-title">
-              Missões
-              <br />
-              acadêmicas
-            </span>
-            <span className="screen-line" />
-          </div>
-        </div>
       </div>
     );
   }
