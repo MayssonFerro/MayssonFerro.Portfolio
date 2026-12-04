@@ -1,5 +1,6 @@
 import React from "react";
 import academicSideQuestImage from "../assets/academic-side-quest-logo-sigla.png";
+import casamentoImage from "../assets/casamento-breno-e-izabela-sunset.jpg";
 import checkpointLogo from "../assets/checkpoint-logo.png";
 import projetoTVsImage from "../assets/projeto-tvs-partiuif.png";
 
@@ -21,22 +22,6 @@ const featuredProjects = [
   },
   {
     number: "02",
-    name: "Projeto-TVs",
-    category: "Educação · Comunicação",
-    type: "Sistema web · IFMS",
-    description:
-      "Uma central para levar informação a cada tela do campus. Gerencie avisos, eventos e conteúdos programados em um só lugar, com atualizações pensadas para a rotina do IFMS.",
-    image: projetoTVsImage,
-    imageAlt:
-      "Arte do curso preparatório #PartiuIF para ingresso no IFMS, com uma estudante e o logotipo do projeto",
-    visualLabel: "Informação em todos os espaços",
-    features: ["Conteúdo agendado", "Gestão de telas", "Avisos e eventos"],
-    technologies: ["Flask", "Python", "JavaScript", "SQLite"],
-    repository: "https://github.com/MayssonFerro/Projeto-TVs",
-    theme: "projeto-tvs",
-  },
-  {
-    number: "03",
     name: "Academic Side Quest",
     category: "Extensão · TADS",
     type: "Projeto colaborativo · IFMS",
@@ -53,6 +38,22 @@ const featuredProjects = [
     secondaryLabel: "Acessar projeto",
     theme: "academic-side-quest",
   },
+  {
+    number: "03",
+    name: "Projeto-TVs",
+    category: "Educação · Comunicação",
+    type: "Sistema web · IFMS",
+    description:
+      "Uma central para levar informação a cada tela do campus. Gerencie avisos, eventos e conteúdos programados em um só lugar, com atualizações pensadas para a rotina do IFMS.",
+    image: projetoTVsImage,
+    imageAlt:
+      "Arte do curso preparatório #PartiuIF para ingresso no IFMS, com uma estudante e o logotipo do projeto",
+    visualLabel: "Informação em todos os espaços",
+    features: ["Conteúdo agendado", "Gestão de telas", "Avisos e eventos"],
+    technologies: ["Flask", "Python", "JavaScript", "SQLite"],
+    repository: "https://github.com/MayssonFerro/Projeto-TVs",
+    theme: "projeto-tvs",
+  },
 ];
 
 const otherProjects = [
@@ -63,6 +64,9 @@ const otherProjects = [
     type: "Projeto pessoal",
     description:
       "Site-convite para um casamento, com contagem regressiva, informações do evento, lista de presentes e localização.",
+    image: casamentoImage,
+    imageAlt:
+      "Breno e Izabela juntos ao pôr do sol, em uma foto em contraluz",
     visualLabel: "Um dia especial, em cada detalhe",
     technologies: ["HTML", "CSS", "JavaScript"],
     repository: "https://github.com/MayssonFerro/casamento-breno-e-izabela",
