@@ -499,12 +499,12 @@ a:hover .arrow-icon {
 }
 
 .project-artwork--academic-side-quest .project-image {
-  transform: rotate(-5deg);
+  transform: rotate(-2deg);
   transition: transform 350ms ease;
 }
 
 .project-card--academic-side-quest:hover .project-image {
-  transform: rotate(-2deg) scale(1.05);
+  transform: rotate(1deg) scale(1.05);
 }
 
 .project-artwork--academic-side-quest {
@@ -553,6 +553,10 @@ a:hover .arrow-icon {
   color: var(--project-accent);
   font-size: 20px;
   opacity: 0.7;
+}
+
+.project-card--projeto-tvs .art-decoration {
+  display: none;
 }
 
 .project-details {
